@@ -3,7 +3,7 @@
  * Plugin Name:          CartRules One Tag in Cart for WooCommerce
  * Plugin URI:           https://cartrules.com/product/cartrules-one-tag-in-cart-for-woocommerce/
  * Description:          Restrict the WooCommerce cart to products from a single tag at a time.
- * Version:              1.0.5
+ * Version:              1.1.0
  * Requires at least:    6.5
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
@@ -22,7 +22,7 @@ declare( strict_types=1 );
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'CARTRULES_OTIC_VERSION', '1.0.5' );
+define( 'CARTRULES_OTIC_VERSION', '1.1.0' );
 define( 'CARTRULES_OTIC_FILE', __FILE__ );
 define( 'CARTRULES_OTIC_DIR', plugin_dir_path( __FILE__ ) );
 define( 'CARTRULES_OTIC_URL', plugin_dir_url( __FILE__ ) );
@@ -59,6 +59,9 @@ function cartrules_otic_init(): void {
 	new CartRules_OTIC_Cart_Restriction();
 
 	require_once CARTRULES_OTIC_DIR . 'includes/cartrules-otic-settings.php';
+
+	require_once CARTRULES_OTIC_DIR . 'includes/class-cartrules-pro-suggestions.php';
+	CartRules_Pro_Suggestions::init( 'otic', CARTRULES_OTIC_FILE );
 
 	add_filter( 'woocommerce_get_settings_pages', 'cartrules_otic_register_settings_tab' );
 }

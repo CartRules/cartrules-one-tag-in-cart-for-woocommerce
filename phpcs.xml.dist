@@ -47,6 +47,9 @@
 				<element value="cartrules_otic"/>
 				<element value="CartRules_OTIC"/>
 				<element value="CARTRULES_OTIC"/>
+				<!-- Shared across every CartRules plugin (CartRules_Pro_Suggestions, cartrules_* hooks and option). -->
+				<element value="cartrules"/>
+				<element value="CartRules"/>
 			</property>
 		</properties>
 	</rule>

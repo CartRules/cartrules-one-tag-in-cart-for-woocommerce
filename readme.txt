@@ -4,7 +4,7 @@ Tags: woocommerce, cart, product tag, restrict cart, checkout
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.5
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -68,13 +68,26 @@ Both. The restriction is applied when a product is added to the cart, so it work
 
 No, the restriction only applies to the storefront cart. Orders added or changed from wp-admin are not affected.
 
+= Can I hide the PRO suggestions? =
+
+Yes. Tick "Hide PRO suggestions" at the bottom of the settings and they disappear from every CartRules plugin. They only ever appear in the CartRules settings and as a link on the Plugins screen, never as admin notices.
+
 == Installation ==
 
 1. Upload the plugin folder to `/wp-content/plugins/`, or install it through the Plugins menu in WordPress directly.
 2. Activate the plugin through the Plugins menu in WordPress.
 3. Go to WooCommerce > Settings > CartRules > One Tag in Cart to turn the restriction on and choose what should happen.
 
+== Screenshots ==
+
+1. The One Tag in Cart settings under WooCommerce > Settings > CartRules.
+2. A customer trying to add a product with a different tag sees your message, and the cart stays as it was.
+
 == Changelog ==
+
+= 1.1.0 =
+* New: a short "More with CartRules PRO" box in the settings, with the PRO options shown grayed out, and a "PRO version" link on the Plugins screen. One checkbox hides them in every CartRules plugin.
+* Changed: the settings intro is now one sentence.
 
 = 1.0.5 =
 * Added the plugin homepage link.
