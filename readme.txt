@@ -22,6 +22,8 @@ Works with both the classic, shortcode-based cart and checkout, and the newer Wo
 
 = Why upgrade to CartRules PRO? =
 
+https://www.youtube.com/watch?v=8XDSIO5jqYE
+
 This plugin only restricts the cart by tag. CartRules One in Cart PRO replaces it, and every other free CartRules plugin, with a single plugin that handles every rule type and gives you more control over how each one behaves.
 
 **Every rule type, in one plugin**
