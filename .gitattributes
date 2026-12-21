@@ -27,3 +27,4 @@
 /composer.lock export-ignore
 /screenshots export-ignore
 /screenshots.json export-ignore
+/.wordpress-org/blueprints export-ignore

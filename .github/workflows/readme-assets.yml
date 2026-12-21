@@ -32,7 +32,7 @@ jobs:
           if git describe --tags --exact-match HEAD >/dev/null 2>&1; then
             echo "::notice::this commit is release $tag; deploy.yml pushes readme and assets."
             echo "deploy=no" >> "$GITHUB_OUTPUT"
-          elif git diff --quiet "$tag" HEAD -- . ':!readme.txt' ':!.wordpress-org' ':!.github'; then
+          elif git diff --quiet "$tag" HEAD -- . ':!readme.txt' ':!.wordpress-org' ':!.github' ':!.gitattributes'; then
             echo "deploy=yes" >> "$GITHUB_OUTPUT"
           else
             echo "::notice::master has code changes since $tag; the next release deploys readme and assets."
